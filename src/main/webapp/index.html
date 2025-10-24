@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinancePunk: From Copper Coins to Brass Empire</title>
+    <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>FinancePunk</h1>
+            <div class="coin-display">
+                <span class="coin-count" id="coinCount">0</span>
+                <span class="coin-label">coins</span>
+            </div>
+        </header>
+
+        <main class="game-main">
+            <div class="coin-production-section">
+                <div class="mechanical-machine" id="mechanicalMachine">
+                    <div class="machine-body">
+                        <div class="steam-vials">
+                            <div class="vial"></div>
+                            <div class="vial"></div>
+                            <div class="vial"></div>
+                        </div>
+                        <div class="control-lever"></div>
+                        <div class="indicator-lights">
+                            <div class="light red"></div>
+                            <div class="light green"></div>
+                        </div>
+                        <div class="coin-spout"></div>
+                    </div>
+                    <div class="coin-pile" id="coinPile"></div>
+                </div>
+                <button class="click-button" id="clickButton">
+                    <span class="click-text">CLICK FOR COINS!</span>
+                    <span class="click-value" id="clickValue">+1</span>
+                </button>
+            </div>
+
+            <div class="upgrades-section">
+                <h2>MECHANICAL UPGRADES</h2>
+                <div class="upgrades-grid">
+                    <div class="upgrade-card" id="autoSaverUpgrade">
+                        <div class="upgrade-icon">⚙</div>
+                        <div class="upgrade-info">
+                            <h3>Steam Engine</h3>
+                            <p>Automated coin production mechanism</p>
+                            <div class="upgrade-stats">
+                                <span class="upgrade-level">Level: <span id="autoSaverLevel">0</span></span>
+                                <span class="upgrade-cost">Cost: <span id="autoSaverCost">10</span> coins</span>
+                            </div>
+                        </div>
+                        <button class="upgrade-button" id="buyAutoSaver">Buy</button>
+                    </div>
+
+                    <div class="upgrade-card" id="interestBoostUpgrade">
+                        <div class="upgrade-icon">⚡</div>
+                        <div class="upgrade-info">
+                            <h3>Tesla Coil</h3>
+                            <p>Electrical amplification: +<span id="interestRate">0</span>% per minute</p>
+                            <div class="upgrade-stats">
+                                <span class="upgrade-level">Level: <span id="interestBoostLevel">0</span></span>
+                                <span class="upgrade-cost">Cost: <span id="interestBoostCost">50</span> coins</span>
+                            </div>
+                        </div>
+                        <button class="upgrade-button" id="buyInterestBoost">Buy</button>
+                    </div>
+
+                    <div class="upgrade-card" id="bankManagerUpgrade">
+                        <div class="upgrade-icon">🔧</div>
+                        <div class="upgrade-info">
+                            <h3>Mechanical Engineer</h3>
+                            <p>Optimizes production speed by <span id="managerSpeed">0</span>%</p>
+                            <div class="upgrade-stats">
+                                <span class="upgrade-level">Level: <span id="bankManagerLevel">0</span></span>
+                                <span class="upgrade-cost">Cost: <span id="bankManagerCost">200</span> coins</span>
+                            </div>
+                        </div>
+                        <button class="upgrade-button" id="buyBankManager">Buy</button>
+                    </div>
+
+                    <div class="upgrade-card" id="nationalMintUpgrade">
+                        <div class="upgrade-icon">🏭</div>
+                        <div class="upgrade-info">
+                            <h3>Industrial Foundry</h3>
+                            <p>Mass production facility with <span id="mintMultiplier">0</span>x multiplier</p>
+                            <div class="upgrade-stats">
+                                <span class="upgrade-level">Level: <span id="nationalMintLevel">0</span></span>
+                                <span class="upgrade-cost">Cost: <span id="nationalMintCost">1000</span> coins</span>
+                            </div>
+                        </div>
+                        <button class="upgrade-button" id="buyNationalMint">Buy</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-section">
+                <h2>MECHANICAL READOUTS</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-label">Total Coins Earned:</span>
+                        <span class="stat-value" id="totalCoinsEarned">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Coins per Second:</span>
+                        <span class="stat-value" id="coinsPerSecond">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Total Clicks:</span>
+                        <span class="stat-value" id="totalClicks">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Current Facility:</span>
+                        <span class="stat-value" id="currentBank">Copper Workshop</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>
